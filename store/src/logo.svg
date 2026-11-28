@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Prettier JMMB: a tidy page with a spark of polish. Artwork sits in the middle 96px, as the Chrome Web Store asks. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2420"/>
+      <stop offset="1" stop-color="#171311"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ef5a48"/>
+      <stop offset="1" stop-color="#c2281d"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="96" height="96" rx="23" fill="url(#bg)"/>
+  <!-- a faint rim, so the tile holds its edge on a dark toolbar -->
+  <rect x="16.750" y="16.750" width="94.500" height="94.500" rx="22.250" fill="none" stroke="#fff" stroke-opacity=".17" stroke-width="1.500"/>
+  <!-- the page: a heading and three lines, left-aligned -->
+  <rect x="35" y="39" width="24" height="10" rx="5" fill="#f4f1ed"/>
+  <rect x="35" y="59" width="58" height="8" rx="4" fill="#f4f1ed" opacity=".62"/>
+  <rect x="35" y="74" width="46" height="8" rx="4" fill="#f4f1ed" opacity=".42"/>
+  <rect x="35" y="89" width="30" height="8" rx="4" fill="#f4f1ed" opacity=".26"/>
+  <!-- the polish: a four-point spark -->
+  <path d="M84 24c1.7 10 6 14.300 16 16-10 1.700-14.300 6-16 16-1.700-10-6-14.300-16-16 10-1.700 14.300-6 16-16z" fill="url(#spark)"/>
+  <circle cx="68.500" cy="33" r="2.600" fill="#f4f1ed" opacity=".9"/>
+</svg>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prettier JMMB</title>
+    <link rel="stylesheet" href="settings.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Prettier JMMB</h1>
+        <span id="version"></span>
+      </header>
+
+      <section class="card">
+        <div class="row">
+          <div class="text">
+            <label for="privacy">Privacy mode</label>
+            <p id="privacy-hint">Blurs balances, account numbers, your name and who money went to.</p>
+          </div>
+          <input type="checkbox" role="switch" id="privacy" aria-describedby="privacy-hint">
+        </div>
+
+        <div class="row" id="peek-row">
+          <div class="text">
+            <label for="peek">Reveal on hover</label>
+            <p id="peek-hint">Point at a row, card or field to see it. Leave off when sharing your screen.</p>
+          </div>
+          <input type="checkbox" role="switch" id="peek" aria-describedby="peek-hint">
+        </div>
+      </section>
+
+      <p class="note status" id="status-note" role="status"></p>
+      <p class="note" id="shortcut-note"></p>
+      <p class="note">Blurring is visual only. The cheque form's payee, amount and confirm step are never blurred, so you can always check a payment before sending it.</p>
+    </main>
+    <script src="settings.js"></script>
+  </body>
+</html>

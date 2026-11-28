@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Prettier JMMB",
+  "version": "0.28.1",
+  "description": "A cleaner look for JMMB Moneyline, with a privacy mode. Styles only: no script runs inside the bank's pages and nothing reads them.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://moneyline.jmmb.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Prettier JMMB",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    },
+    "default_popup": "settings/settings.html"
+  },
+  "options_ui": {
+    "page": "settings/settings.html",
+    "open_in_tab": false
+  },
+  "commands": {
+    "toggle-privacy": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "Turn privacy mode on or off"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://moneyline.jmmb.com/*"
+      ],
+      "css": [
+        "styles/jmmb.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

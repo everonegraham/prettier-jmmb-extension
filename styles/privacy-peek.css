@@ -1,0 +1,6 @@
+/*
+ * Switches privacy mode on with reveal-on-hover. See privacy-on.css.
+ */
+:root {
+  --pj-privacy: peek;
+}

@@ -1,0 +1,13 @@
+.DS_Store
+*.zip
+*.crx
+*.pem
+
+# Local page snapshots: contain real account data
+reference/
+
+# Build output
+dist/
+
+# Local editor and preview config (machine-specific paths)
+.claude/

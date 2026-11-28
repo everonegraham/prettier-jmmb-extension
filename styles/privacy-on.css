@@ -1,0 +1,8 @@
+/*
+ * Switches privacy mode on. The rules live in jmmb.css and apply while the
+ * root element carries this property. Added and removed by the extension's
+ * settings; see background.js.
+ */
+:root {
+  --pj-privacy: on;
+}
